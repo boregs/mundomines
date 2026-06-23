@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:cooked_beef": 2,
+      "minecraft:copper_boots": 1,
+      "minecraft:copper_leggings": 1,
+      "minecraft:wooden_spear": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:copper_helmet": 1,
+      "minecraft:dirt": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 4676,
+      "minecraft:walk_one_cm": 45012,
+      "minecraft:leave_game": 3,
+      "minecraft:horse_one_cm": 2377,
+      "minecraft:walk_under_water_one_cm": 212,
+      "minecraft:damage_taken": 171,
+      "minecraft:damage_dealt": 98,
+      "minecraft:play_time": 9173,
+      "minecraft:jump": 343,
+      "minecraft:time_since_death": 9173,
+      "minecraft:sprint_one_cm": 40253,
+      "minecraft:open_chest": 12,
+      "minecraft:sleep_in_bed": 1,
+      "minecraft:fall_one_cm": 14471,
+      "minecraft:swim_one_cm": 3569,
+      "minecraft:total_world_time": 9173,
+      "minecraft:fly_one_cm": 94383,
+      "minecraft:walk_on_water_one_cm": 406,
+      "minecraft:crouch_one_cm": 19,
+      "minecraft:sneak_time": 21
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 1,
+      "minecraft:cooked_beef": 7
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 3
+    }
+  },
+  "DataVersion": 4671
+}
